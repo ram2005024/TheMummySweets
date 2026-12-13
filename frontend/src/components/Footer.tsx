@@ -21,10 +21,7 @@ export default function Footer() {
             go‑to destination for irresistible mithai, crunchy snacks, and
             delightful treats. Whether it’s a festive celebration or a casual
             craving, we serve happiness in every bite. Easy to find, impossible
-            to forget — Butwal’s sweetest corner awaits
-            you!sdfdsfsdfdsfsfdsfsdfsdfdsfdsfsdfsdfsdfsdfsdfhello bro how are
-            you are you fine and doing great lets meet in the sunday and lets do
-            thesdfsdfdsfsdfsdfsdfsdfsdfdsfdsfsdfsdf
+            to forget — Butwal’s sweetest corner awaits you!
           </p>
         </div>
 
