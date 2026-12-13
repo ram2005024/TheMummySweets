@@ -22,7 +22,9 @@ export default function Footer() {
             delightful treats. Whether it’s a festive celebration or a casual
             craving, we serve happiness in every bite. Easy to find, impossible
             to forget — Butwal’s sweetest corner awaits
-            you!sdfdsfsdfdsfsfdsfsdfsdfdsfdsfsdfsdfsdfsdfsdf
+            you!sdfdsfsdfdsfsfdsfsdfsdfdsfdsfsdfsdfsdfsdfsdfhello bro how are
+            you are you fine and doing great lets meet in the sunday and lets do
+            the
           </p>
         </div>
 
