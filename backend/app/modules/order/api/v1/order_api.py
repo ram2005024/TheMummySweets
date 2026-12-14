@@ -2,9 +2,6 @@ import json
 from typing import Annotated
 from uuid import UUID
 
-from fastapi import APIRouter, Depends, Request, WebSocket, WebSocketDisconnect
-from sqlalchemy.ext.asyncio import AsyncSession
-
 from app.core.db import get_db
 from app.dependencies.permission import RolePermission
 from app.modules.auth.models.user import User
@@ -26,6 +23,8 @@ from app.modules.order.service.order_service import OrderService
 from app.schemas.common import SuccessResponse
 from app.websocket.dependencies import verify_socket_connection
 from app.websocket.user_ws_manager import user_manager
+from fastapi import APIRouter, Depends, Request, WebSocket, WebSocketDisconnect
+from sqlalchemy.ext.asyncio import AsyncSession
 
 order_api = APIRouter(prefix="/order", tags=["Order Endpoints"])
 
